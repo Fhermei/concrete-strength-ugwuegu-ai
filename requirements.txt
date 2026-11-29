@@ -1,11 +1,10 @@
 numpy==2.2.6
 pandas==2.3.3
-scipy==1.16.2
-scikit-learn==X.Y.Z
-matplotlib==3.10.6
+scikit-learn==1.7.2
+scipy
 joblib==1.5.2
-streamlit==1.52.1
-xgboost==3.3.0
+matplotlib
+streamlit
+xgboost
 lightgbm==4.6.0
 catboost==1.2.10
-shap
