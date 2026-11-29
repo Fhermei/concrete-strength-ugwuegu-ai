@@ -1,0 +1,251 @@
+{
+  "student": "MBEYI, PASCHAL AGHA",
+  "matric": "2021100000511",
+  "topic": "Artificial Intelligence Method for Predicting the Strength of Concrete Using Ugwuegu Sandstone",
+  "best_model": "Extra Trees",
+  "committee": [
+    "Extra Trees",
+    "Gradient Boosting",
+    "Random Forest"
+  ],
+  "features": [
+    "cement",
+    "fine_aggregate",
+    "coarse_aggregate",
+    "sandstone",
+    "water",
+    "water_cement_ratio",
+    "age_days",
+    "fly_ash",
+    "ggbs_slag",
+    "superplasticizer",
+    "sandstone_pct",
+    "water_binder_ratio"
+  ],
+  "sklearn_version": "1.7.2",
+  "python": "3.12.10",
+  "n_specimens": 2615,
+  "n_mixes": 1161,
+  "n_train": 2070,
+  "n_test": 545,
+  "rel_resid_q05": -0.22825581354552896,
+  "rel_resid_q95": 0.2149820822383392,
+  "ranges": {
+    "cement": [
+      135.09799999999998,
+      525.0,
+      102.0,
+      540.0
+    ],
+    "fine_aggregate": [
+      594.0,
+      942.0,
+      594.0,
+      992.6
+    ],
+    "coarse_aggregate": [
+      709.82,
+      1167.0,
+      0.0,
+      1398.0
+    ],
+    "sandstone": [
+      0.0,
+      0.0,
+      0.0,
+      1017.9
+    ],
+    "water": [
+      140.8,
+      240.86000000000013,
+      110.0,
+      250.0
+    ],
+    "water_cement_ratio": [
+      0.3019,
+      1.4732240000000005,
+      0.2552,
+      1.8824
+    ],
+    "age_days": [
+      3.0,
+      270.0,
+      1.0,
+      365.0
+    ],
+    "fly_ash": [
+      0.0,
+      233.794000000001,
+      0.0,
+      260.0
+    ],
+    "ggbs_slag": [
+      0.0,
+      261.8920000000003,
+      0.0,
+      359.4
+    ],
+    "superplasticizer": [
+      0.0,
+      18.772000000000027,
+      0.0,
+      32.2
+    ],
+    "sandstone_pct": [
+      0.0,
+      0.0,
+      0.0,
+      100.0
+    ],
+    "water_binder_ratio": [
+      0.2796972376282721,
+      0.7529411764705882,
+      0.23507335380416242,
+      0.9
+    ]
+  },
+  "best_test_metrics": {
+    "Test_R2": 0.831975334754311,
+    "Test_RMSE": 5.710958688942593,
+    "Test_MAE": 3.4403203190968665,
+    "Test_MAPE": 16.124585914016404
+  },
+  "n_iter": 24,
+  "fast": false,
+  "tuned_params": {
+    "Multiple Linear Regression": {},
+    "Decision Tree": {
+      "min_samples_split": 2,
+      "min_samples_leaf": 5,
+      "max_depth": 8
+    },
+    "Random Forest": {
+      "n_estimators": 150,
+      "min_samples_leaf": 1,
+      "max_features": 0.7,
+      "max_depth": 12
+    },
+    "Extra Trees": {
+      "n_estimators": 250,
+      "min_samples_leaf": 1,
+      "max_features": 0.8,
+      "max_depth": 18
+    },
+    "Gradient Boosting": {
+      "learning_rate": 0.03050945891610522,
+      "max_depth": 5,
+      "min_samples_leaf": 2,
+      "n_estimators": 221,
+      "subsample": 0.7021198915659151
+    },
+    "HistGradientBoosting": {
+      "l2_regularization": 0.09565499215943825,
+      "learning_rate": 0.021648036763001914,
+      "max_iter": 405,
+      "max_leaf_nodes": 24,
+      "min_samples_leaf": 8
+    },
+    "SVR": {
+      "model__regressor__C": 9.524343463907696,
+      "model__regressor__epsilon": 0.1,
+      "model__regressor__gamma": 0.041087915453240795
+    },
+    "MLP Neural Network": {
+      "model__regressor__activation": "tanh",
+      "model__regressor__alpha": 0.02388555817868859,
+      "model__regressor__hidden_layer_sizes": [
+        64,
+        64,
+        32
+      ],
+      "model__regressor__learning_rate_init": 0.0018678802571070686
+    },
+    "XGBoost": {
+      "colsample_bytree": 0.6443563283247326,
+      "learning_rate": 0.05500048226003292,
+      "max_depth": 5,
+      "n_estimators": 262,
+      "reg_lambda": 6.187670675880954,
+      "subsample": 0.8426110669546335
+    },
+    "LightGBM": {
+      "colsample_bytree": 0.6056319290860338,
+      "learning_rate": 0.031613486864962057,
+      "min_child_samples": 12,
+      "n_estimators": 362,
+      "num_leaves": 42,
+      "subsample": 0.9313811040057837,
+      "subsample_freq": 1
+    },
+    "CatBoost": {
+      "depth": 8,
+      "iterations": 300,
+      "l2_leaf_reg": 1.5255793090045733,
+      "learning_rate": 0.1204262037029521
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "F": 408.5730123321637,
+      "p": 0.0,
+      "R2": 0.6332409719230327,
+      "n": 2615,
+      "k": 11,
+      "reject_H0": true
+    },
+    "H2": {
+      "friedman_test_errors": {
+        "chi2": 230.4643869891588,
+        "p": 6.864102958312124e-44,
+        "k": 11,
+        "n": 545,
+        "reject_H0": true
+      },
+      "friedman_cv_rmse": {
+        "chi2": 32.94545454545454,
+        "p": 0.00027819465015978294,
+        "k": 11,
+        "n": 5,
+        "reject_H0": true
+      }
+    },
+    "H3": {
+      "friedman": {
+        "chi2": 16.0,
+        "p": 0.0030191636511226055,
+        "blocks": 4,
+        "levels": 5,
+        "reject_H0": true
+      },
+      "ols": {
+        "slope_per_pct": -0.29264999999999997,
+        "p_slope": 8.501513743393976e-11,
+        "age_coef": 0.48371428571428576,
+        "p_age": 4.675150292791412e-15,
+        "R2": 0.9806292886027193,
+        "n": 20,
+        "reject_H0": true
+      },
+      "loss_vs_control_28d_pct": {
+        "0%": 0.0,
+        "5%": -6.258457374830846,
+        "10%": -15.25710419485791,
+        "15%": -18.200270635994585,
+        "20%": -19.925575101488487
+      }
+    }
+  },
+  "trained_models_available": [
+    "Multiple Linear Regression",
+    "Decision Tree",
+    "Random Forest",
+    "Extra Trees",
+    "Gradient Boosting",
+    "HistGradientBoosting",
+    "SVR",
+    "MLP Neural Network",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+  ]
+}

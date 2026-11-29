@@ -1,0 +1,245 @@
+study,mix_group,model,age_days,sandstone_pct,measured,predicted
+MBEYI lab (granite + Ugwuegu sandstone),0,Multiple Linear Regression,7.0,0.0,18.77,32.8977194691379
+MBEYI lab (granite + Ugwuegu sandstone),0,Multiple Linear Regression,14.0,0.0,22.89,33.70215550420181
+MBEYI lab (granite + Ugwuegu sandstone),0,Multiple Linear Regression,21.0,0.0,26.87,34.50659153926573
+MBEYI lab (granite + Ugwuegu sandstone),0,Multiple Linear Regression,28.0,0.0,29.56,35.31102757432964
+MBEYI lab (granite + Ugwuegu sandstone),0,Decision Tree,7.0,0.0,18.77,31.837393162435895
+MBEYI lab (granite + Ugwuegu sandstone),0,Decision Tree,14.0,0.0,22.89,31.837393162435895
+MBEYI lab (granite + Ugwuegu sandstone),0,Decision Tree,21.0,0.0,26.87,31.837393162435895
+MBEYI lab (granite + Ugwuegu sandstone),0,Decision Tree,28.0,0.0,29.56,24.892
+MBEYI lab (granite + Ugwuegu sandstone),0,Random Forest,7.0,0.0,18.77,25.492911130240536
+MBEYI lab (granite + Ugwuegu sandstone),0,Random Forest,14.0,0.0,22.89,26.119583828653237
+MBEYI lab (granite + Ugwuegu sandstone),0,Random Forest,21.0,0.0,26.87,27.434762423424473
+MBEYI lab (granite + Ugwuegu sandstone),0,Random Forest,28.0,0.0,29.56,32.27887242535011
+MBEYI lab (granite + Ugwuegu sandstone),0,Extra Trees,7.0,0.0,18.77,26.348633251425785
+MBEYI lab (granite + Ugwuegu sandstone),0,Extra Trees,14.0,0.0,22.89,28.259229515175324
+MBEYI lab (granite + Ugwuegu sandstone),0,Extra Trees,21.0,0.0,26.87,31.859634969747315
+MBEYI lab (granite + Ugwuegu sandstone),0,Extra Trees,28.0,0.0,29.56,34.2957034299429
+MBEYI lab (granite + Ugwuegu sandstone),0,Gradient Boosting,7.0,0.0,18.77,20.056385718309414
+MBEYI lab (granite + Ugwuegu sandstone),0,Gradient Boosting,14.0,0.0,22.89,21.162363117633916
+MBEYI lab (granite + Ugwuegu sandstone),0,Gradient Boosting,21.0,0.0,26.87,22.11237765488423
+MBEYI lab (granite + Ugwuegu sandstone),0,Gradient Boosting,28.0,0.0,29.56,28.36574561284645
+MBEYI lab (granite + Ugwuegu sandstone),0,HistGradientBoosting,7.0,0.0,18.77,11.297061370968986
+MBEYI lab (granite + Ugwuegu sandstone),0,HistGradientBoosting,14.0,0.0,22.89,11.911361415297517
+MBEYI lab (granite + Ugwuegu sandstone),0,HistGradientBoosting,21.0,0.0,26.87,11.968832108620987
+MBEYI lab (granite + Ugwuegu sandstone),0,HistGradientBoosting,28.0,0.0,29.56,17.615886186657683
+MBEYI lab (granite + Ugwuegu sandstone),0,SVR,7.0,0.0,18.77,25.61935488583832
+MBEYI lab (granite + Ugwuegu sandstone),0,SVR,14.0,0.0,22.89,27.450154540439428
+MBEYI lab (granite + Ugwuegu sandstone),0,SVR,21.0,0.0,26.87,29.07655665004598
+MBEYI lab (granite + Ugwuegu sandstone),0,SVR,28.0,0.0,29.56,30.496324723376688
+MBEYI lab (granite + Ugwuegu sandstone),0,MLP Neural Network,7.0,0.0,18.77,18.082201915507916
+MBEYI lab (granite + Ugwuegu sandstone),0,MLP Neural Network,14.0,0.0,22.89,20.266985016435275
+MBEYI lab (granite + Ugwuegu sandstone),0,MLP Neural Network,21.0,0.0,26.87,22.53164412513004
+MBEYI lab (granite + Ugwuegu sandstone),0,MLP Neural Network,28.0,0.0,29.56,24.793907052548356
+MBEYI lab (granite + Ugwuegu sandstone),0,XGBoost,7.0,0.0,18.77,5.151913642883301
+MBEYI lab (granite + Ugwuegu sandstone),0,XGBoost,14.0,0.0,22.89,5.56921911239624
+MBEYI lab (granite + Ugwuegu sandstone),0,XGBoost,21.0,0.0,26.87,5.671020984649658
+MBEYI lab (granite + Ugwuegu sandstone),0,XGBoost,28.0,0.0,29.56,11.760781288146973
+MBEYI lab (granite + Ugwuegu sandstone),0,LightGBM,7.0,0.0,18.77,10.049279344736423
+MBEYI lab (granite + Ugwuegu sandstone),0,LightGBM,14.0,0.0,22.89,11.16150919547535
+MBEYI lab (granite + Ugwuegu sandstone),0,LightGBM,21.0,0.0,26.87,11.726869672762302
+MBEYI lab (granite + Ugwuegu sandstone),0,LightGBM,28.0,0.0,29.56,17.591294674976563
+MBEYI lab (granite + Ugwuegu sandstone),0,CatBoost,7.0,0.0,18.77,-1.6926296110542083
+MBEYI lab (granite + Ugwuegu sandstone),0,CatBoost,14.0,0.0,22.89,-0.3915814052887576
+MBEYI lab (granite + Ugwuegu sandstone),0,CatBoost,21.0,0.0,26.87,2.090837125730644
+MBEYI lab (granite + Ugwuegu sandstone),0,CatBoost,28.0,0.0,29.56,3.1955305373662704
+MBEYI lab (granite + Ugwuegu sandstone),1,Multiple Linear Regression,7.0,5.0,17.18,28.201867551811635
+MBEYI lab (granite + Ugwuegu sandstone),1,Multiple Linear Regression,14.0,5.0,21.06,29.007281738075935
+MBEYI lab (granite + Ugwuegu sandstone),1,Multiple Linear Regression,21.0,5.0,25.49,29.812695924340236
+MBEYI lab (granite + Ugwuegu sandstone),1,Multiple Linear Regression,28.0,5.0,27.71,30.618110110604533
+MBEYI lab (granite + Ugwuegu sandstone),1,Decision Tree,7.0,5.0,17.18,31.5042798354321
+MBEYI lab (granite + Ugwuegu sandstone),1,Decision Tree,14.0,5.0,21.06,31.5042798354321
+MBEYI lab (granite + Ugwuegu sandstone),1,Decision Tree,21.0,5.0,25.49,31.5042798354321
+MBEYI lab (granite + Ugwuegu sandstone),1,Decision Tree,28.0,5.0,27.71,25.262
+MBEYI lab (granite + Ugwuegu sandstone),1,Random Forest,7.0,5.0,17.18,22.80532268360539
+MBEYI lab (granite + Ugwuegu sandstone),1,Random Forest,14.0,5.0,21.06,23.732279386113632
+MBEYI lab (granite + Ugwuegu sandstone),1,Random Forest,21.0,5.0,25.49,25.600035470751187
+MBEYI lab (granite + Ugwuegu sandstone),1,Random Forest,28.0,5.0,27.71,30.875211104673916
+MBEYI lab (granite + Ugwuegu sandstone),1,Extra Trees,7.0,5.0,17.18,18.081229444445025
+MBEYI lab (granite + Ugwuegu sandstone),1,Extra Trees,14.0,5.0,21.06,21.77614666666672
+MBEYI lab (granite + Ugwuegu sandstone),1,Extra Trees,21.0,5.0,25.49,25.278367751064916
+MBEYI lab (granite + Ugwuegu sandstone),1,Extra Trees,28.0,5.0,27.71,28.10486104821345
+MBEYI lab (granite + Ugwuegu sandstone),1,Gradient Boosting,7.0,5.0,17.18,21.818770834978064
+MBEYI lab (granite + Ugwuegu sandstone),1,Gradient Boosting,14.0,5.0,21.06,24.151168839120654
+MBEYI lab (granite + Ugwuegu sandstone),1,Gradient Boosting,21.0,5.0,25.49,24.237021494080754
+MBEYI lab (granite + Ugwuegu sandstone),1,Gradient Boosting,28.0,5.0,27.71,32.57294846536724
+MBEYI lab (granite + Ugwuegu sandstone),1,HistGradientBoosting,7.0,5.0,17.18,25.205369181470452
+MBEYI lab (granite + Ugwuegu sandstone),1,HistGradientBoosting,14.0,5.0,21.06,25.686726693705562
+MBEYI lab (granite + Ugwuegu sandstone),1,HistGradientBoosting,21.0,5.0,25.49,26.049579351036773
+MBEYI lab (granite + Ugwuegu sandstone),1,HistGradientBoosting,28.0,5.0,27.71,32.44190443947215
+MBEYI lab (granite + Ugwuegu sandstone),1,SVR,7.0,5.0,17.18,19.729665648833663
+MBEYI lab (granite + Ugwuegu sandstone),1,SVR,14.0,5.0,21.06,22.09110714640603
+MBEYI lab (granite + Ugwuegu sandstone),1,SVR,21.0,5.0,25.49,24.257508376921493
+MBEYI lab (granite + Ugwuegu sandstone),1,SVR,28.0,5.0,27.71,26.222478656453866
+MBEYI lab (granite + Ugwuegu sandstone),1,MLP Neural Network,7.0,5.0,17.18,17.362075123787022
+MBEYI lab (granite + Ugwuegu sandstone),1,MLP Neural Network,14.0,5.0,21.06,20.09930118098954
+MBEYI lab (granite + Ugwuegu sandstone),1,MLP Neural Network,21.0,5.0,25.49,23.386231146376574
+MBEYI lab (granite + Ugwuegu sandstone),1,MLP Neural Network,28.0,5.0,27.71,26.74393071899602
+MBEYI lab (granite + Ugwuegu sandstone),1,XGBoost,7.0,5.0,17.18,26.54296875
+MBEYI lab (granite + Ugwuegu sandstone),1,XGBoost,14.0,5.0,21.06,26.874696731567383
+MBEYI lab (granite + Ugwuegu sandstone),1,XGBoost,21.0,5.0,25.49,26.933116912841797
+MBEYI lab (granite + Ugwuegu sandstone),1,XGBoost,28.0,5.0,27.71,32.59303283691406
+MBEYI lab (granite + Ugwuegu sandstone),1,LightGBM,7.0,5.0,17.18,15.848182194798364
+MBEYI lab (granite + Ugwuegu sandstone),1,LightGBM,14.0,5.0,21.06,17.070497086980303
+MBEYI lab (granite + Ugwuegu sandstone),1,LightGBM,21.0,5.0,25.49,17.94909078100179
+MBEYI lab (granite + Ugwuegu sandstone),1,LightGBM,28.0,5.0,27.71,23.741096219012746
+MBEYI lab (granite + Ugwuegu sandstone),1,CatBoost,7.0,5.0,17.18,24.57165015840963
+MBEYI lab (granite + Ugwuegu sandstone),1,CatBoost,14.0,5.0,21.06,26.311880019586997
+MBEYI lab (granite + Ugwuegu sandstone),1,CatBoost,21.0,5.0,25.49,28.91818762235335
+MBEYI lab (granite + Ugwuegu sandstone),1,CatBoost,28.0,5.0,27.71,31.97281605585364
+MBEYI lab (granite + Ugwuegu sandstone),2,Multiple Linear Regression,7.0,10.0,15.77,23.855207244171453
+MBEYI lab (granite + Ugwuegu sandstone),2,Multiple Linear Regression,14.0,10.0,19.14,24.661185178430927
+MBEYI lab (granite + Ugwuegu sandstone),2,Multiple Linear Regression,21.0,10.0,22.07,25.467163112690407
+MBEYI lab (granite + Ugwuegu sandstone),2,Multiple Linear Regression,28.0,10.0,25.05,26.27314104694988
+MBEYI lab (granite + Ugwuegu sandstone),2,Decision Tree,7.0,10.0,15.77,23.540000000000003
+MBEYI lab (granite + Ugwuegu sandstone),2,Decision Tree,14.0,10.0,19.14,23.540000000000003
+MBEYI lab (granite + Ugwuegu sandstone),2,Decision Tree,21.0,10.0,22.07,23.540000000000003
+MBEYI lab (granite + Ugwuegu sandstone),2,Decision Tree,28.0,10.0,25.05,25.794
+MBEYI lab (granite + Ugwuegu sandstone),2,Random Forest,7.0,10.0,15.77,17.94919358853632
+MBEYI lab (granite + Ugwuegu sandstone),2,Random Forest,14.0,10.0,19.14,20.032577780456513
+MBEYI lab (granite + Ugwuegu sandstone),2,Random Forest,21.0,10.0,22.07,23.209396980929245
+MBEYI lab (granite + Ugwuegu sandstone),2,Random Forest,28.0,10.0,25.05,27.981218956096956
+MBEYI lab (granite + Ugwuegu sandstone),2,Extra Trees,7.0,10.0,15.77,15.871599999999962
+MBEYI lab (granite + Ugwuegu sandstone),2,Extra Trees,14.0,10.0,19.14,19.503720000000023
+MBEYI lab (granite + Ugwuegu sandstone),2,Extra Trees,21.0,10.0,22.07,23.770162339181034
+MBEYI lab (granite + Ugwuegu sandstone),2,Extra Trees,28.0,10.0,25.05,26.114666260749566
+MBEYI lab (granite + Ugwuegu sandstone),2,Gradient Boosting,7.0,10.0,15.77,18.60112084562594
+MBEYI lab (granite + Ugwuegu sandstone),2,Gradient Boosting,14.0,10.0,19.14,21.205006777614745
+MBEYI lab (granite + Ugwuegu sandstone),2,Gradient Boosting,21.0,10.0,22.07,22.653819223211748
+MBEYI lab (granite + Ugwuegu sandstone),2,Gradient Boosting,28.0,10.0,25.05,29.138627555242053
+MBEYI lab (granite + Ugwuegu sandstone),2,HistGradientBoosting,7.0,10.0,15.77,20.571317734504014
+MBEYI lab (granite + Ugwuegu sandstone),2,HistGradientBoosting,14.0,10.0,19.14,20.945381713407162
+MBEYI lab (granite + Ugwuegu sandstone),2,HistGradientBoosting,21.0,10.0,22.07,21.07084864534143
+MBEYI lab (granite + Ugwuegu sandstone),2,HistGradientBoosting,28.0,10.0,25.05,27.233402613054107
+MBEYI lab (granite + Ugwuegu sandstone),2,SVR,7.0,10.0,15.77,16.979647874937996
+MBEYI lab (granite + Ugwuegu sandstone),2,SVR,14.0,10.0,19.14,19.580417222733804
+MBEYI lab (granite + Ugwuegu sandstone),2,SVR,21.0,10.0,22.07,22.02219380894546
+MBEYI lab (granite + Ugwuegu sandstone),2,SVR,28.0,10.0,25.05,24.295001928347883
+MBEYI lab (granite + Ugwuegu sandstone),2,MLP Neural Network,7.0,10.0,15.77,15.498791676466695
+MBEYI lab (granite + Ugwuegu sandstone),2,MLP Neural Network,14.0,10.0,19.14,17.801692764377012
+MBEYI lab (granite + Ugwuegu sandstone),2,MLP Neural Network,21.0,10.0,22.07,21.30724096359517
+MBEYI lab (granite + Ugwuegu sandstone),2,MLP Neural Network,28.0,10.0,25.05,25.77988959486718
+MBEYI lab (granite + Ugwuegu sandstone),2,XGBoost,7.0,10.0,15.77,20.26399803161621
+MBEYI lab (granite + Ugwuegu sandstone),2,XGBoost,14.0,10.0,19.14,20.87857437133789
+MBEYI lab (granite + Ugwuegu sandstone),2,XGBoost,21.0,10.0,22.07,21.56725311279297
+MBEYI lab (granite + Ugwuegu sandstone),2,XGBoost,28.0,10.0,25.05,27.651165008544922
+MBEYI lab (granite + Ugwuegu sandstone),2,LightGBM,7.0,10.0,15.77,21.152009891340793
+MBEYI lab (granite + Ugwuegu sandstone),2,LightGBM,14.0,10.0,19.14,22.59247849164858
+MBEYI lab (granite + Ugwuegu sandstone),2,LightGBM,21.0,10.0,22.07,23.62545233018663
+MBEYI lab (granite + Ugwuegu sandstone),2,LightGBM,28.0,10.0,25.05,29.771045069098072
+MBEYI lab (granite + Ugwuegu sandstone),2,CatBoost,7.0,10.0,15.77,19.9199746812613
+MBEYI lab (granite + Ugwuegu sandstone),2,CatBoost,14.0,10.0,19.14,21.798388666695466
+MBEYI lab (granite + Ugwuegu sandstone),2,CatBoost,21.0,10.0,22.07,25.04875225352748
+MBEYI lab (granite + Ugwuegu sandstone),2,CatBoost,28.0,10.0,25.05,27.893144995778815
+MBEYI lab (granite + Ugwuegu sandstone),3,Multiple Linear Regression,7.0,15.0,14.52,18.682767713298794
+MBEYI lab (granite + Ugwuegu sandstone),3,Multiple Linear Regression,14.0,15.0,17.89,19.48901780919484
+MBEYI lab (granite + Ugwuegu sandstone),3,Multiple Linear Regression,21.0,15.0,21.76,20.29526790509089
+MBEYI lab (granite + Ugwuegu sandstone),3,Multiple Linear Regression,28.0,15.0,24.18,21.101518000986935
+MBEYI lab (granite + Ugwuegu sandstone),3,Decision Tree,7.0,15.0,14.52,19.156666666666666
+MBEYI lab (granite + Ugwuegu sandstone),3,Decision Tree,14.0,15.0,17.89,19.156666666666666
+MBEYI lab (granite + Ugwuegu sandstone),3,Decision Tree,21.0,15.0,21.76,19.156666666666666
+MBEYI lab (granite + Ugwuegu sandstone),3,Decision Tree,28.0,15.0,24.18,25.968
+MBEYI lab (granite + Ugwuegu sandstone),3,Random Forest,7.0,15.0,14.52,16.177451132909628
+MBEYI lab (granite + Ugwuegu sandstone),3,Random Forest,14.0,15.0,17.89,18.684886161616145
+MBEYI lab (granite + Ugwuegu sandstone),3,Random Forest,21.0,15.0,21.76,21.213888369408355
+MBEYI lab (granite + Ugwuegu sandstone),3,Random Forest,28.0,15.0,24.18,26.569764820711477
+MBEYI lab (granite + Ugwuegu sandstone),3,Extra Trees,7.0,15.0,14.52,14.813719999999964
+MBEYI lab (granite + Ugwuegu sandstone),3,Extra Trees,14.0,15.0,17.89,18.100639999999977
+MBEYI lab (granite + Ugwuegu sandstone),3,Extra Trees,21.0,15.0,21.76,21.54191999999996
+MBEYI lab (granite + Ugwuegu sandstone),3,Extra Trees,28.0,15.0,24.18,24.454140000000084
+MBEYI lab (granite + Ugwuegu sandstone),3,Gradient Boosting,7.0,15.0,14.52,17.694519981611556
+MBEYI lab (granite + Ugwuegu sandstone),3,Gradient Boosting,14.0,15.0,17.89,20.082021414058193
+MBEYI lab (granite + Ugwuegu sandstone),3,Gradient Boosting,21.0,15.0,21.76,21.53939226082676
+MBEYI lab (granite + Ugwuegu sandstone),3,Gradient Boosting,28.0,15.0,24.18,26.183332917153336
+MBEYI lab (granite + Ugwuegu sandstone),3,HistGradientBoosting,7.0,15.0,14.52,20.05612872756475
+MBEYI lab (granite + Ugwuegu sandstone),3,HistGradientBoosting,14.0,15.0,17.89,20.32272385465443
+MBEYI lab (granite + Ugwuegu sandstone),3,HistGradientBoosting,21.0,15.0,21.76,20.36110625380575
+MBEYI lab (granite + Ugwuegu sandstone),3,HistGradientBoosting,28.0,15.0,24.18,26.579320221190976
+MBEYI lab (granite + Ugwuegu sandstone),3,SVR,7.0,15.0,14.52,15.796746118438758
+MBEYI lab (granite + Ugwuegu sandstone),3,SVR,14.0,15.0,17.89,17.993181207607552
+MBEYI lab (granite + Ugwuegu sandstone),3,SVR,21.0,15.0,21.76,20.082679119792967
+MBEYI lab (granite + Ugwuegu sandstone),3,SVR,28.0,15.0,24.18,22.05542430030911
+MBEYI lab (granite + Ugwuegu sandstone),3,MLP Neural Network,7.0,15.0,14.52,14.114907010629462
+MBEYI lab (granite + Ugwuegu sandstone),3,MLP Neural Network,14.0,15.0,17.89,16.069945896249802
+MBEYI lab (granite + Ugwuegu sandstone),3,MLP Neural Network,21.0,15.0,21.76,19.297735896330984
+MBEYI lab (granite + Ugwuegu sandstone),3,MLP Neural Network,28.0,15.0,24.18,23.88111986265285
+MBEYI lab (granite + Ugwuegu sandstone),3,XGBoost,7.0,15.0,14.52,19.382585525512695
+MBEYI lab (granite + Ugwuegu sandstone),3,XGBoost,14.0,15.0,17.89,20.073183059692383
+MBEYI lab (granite + Ugwuegu sandstone),3,XGBoost,21.0,15.0,21.76,20.777050018310547
+MBEYI lab (granite + Ugwuegu sandstone),3,XGBoost,28.0,15.0,24.18,27.131874084472656
+MBEYI lab (granite + Ugwuegu sandstone),3,LightGBM,7.0,15.0,14.52,18.871337042783978
+MBEYI lab (granite + Ugwuegu sandstone),3,LightGBM,14.0,15.0,17.89,20.475414071713185
+MBEYI lab (granite + Ugwuegu sandstone),3,LightGBM,21.0,15.0,21.76,21.339451678072066
+MBEYI lab (granite + Ugwuegu sandstone),3,LightGBM,28.0,15.0,24.18,27.860409383975416
+MBEYI lab (granite + Ugwuegu sandstone),3,CatBoost,7.0,15.0,14.52,17.832912599793765
+MBEYI lab (granite + Ugwuegu sandstone),3,CatBoost,14.0,15.0,17.89,19.880789756636982
+MBEYI lab (granite + Ugwuegu sandstone),3,CatBoost,21.0,15.0,21.76,22.86831929657485
+MBEYI lab (granite + Ugwuegu sandstone),3,CatBoost,28.0,15.0,24.18,25.855378290791084
+MBEYI lab (granite + Ugwuegu sandstone),4,Multiple Linear Regression,7.0,20.0,13.83,9.676635933759904
+MBEYI lab (granite + Ugwuegu sandstone),4,Multiple Linear Regression,14.0,20.0,17.04,10.482386843030035
+MBEYI lab (granite + Ugwuegu sandstone),4,Multiple Linear Regression,21.0,20.0,20.83,11.288137752300152
+MBEYI lab (granite + Ugwuegu sandstone),4,Multiple Linear Regression,28.0,20.0,23.67,12.093888661570283
+MBEYI lab (granite + Ugwuegu sandstone),4,Decision Tree,7.0,20.0,13.83,19.43111111111111
+MBEYI lab (granite + Ugwuegu sandstone),4,Decision Tree,14.0,20.0,17.04,19.43111111111111
+MBEYI lab (granite + Ugwuegu sandstone),4,Decision Tree,21.0,20.0,20.83,19.43111111111111
+MBEYI lab (granite + Ugwuegu sandstone),4,Decision Tree,28.0,20.0,23.67,26.07
+MBEYI lab (granite + Ugwuegu sandstone),4,Random Forest,7.0,20.0,13.83,15.93138576494427
+MBEYI lab (granite + Ugwuegu sandstone),4,Random Forest,14.0,20.0,17.04,18.177486190476188
+MBEYI lab (granite + Ugwuegu sandstone),4,Random Forest,21.0,20.0,20.83,21.17409538239542
+MBEYI lab (granite + Ugwuegu sandstone),4,Random Forest,28.0,20.0,23.67,26.37110873017625
+MBEYI lab (granite + Ugwuegu sandstone),4,Extra Trees,7.0,20.0,13.83,14.463519999999983
+MBEYI lab (granite + Ugwuegu sandstone),4,Extra Trees,14.0,20.0,17.04,17.84310666666666
+MBEYI lab (granite + Ugwuegu sandstone),4,Extra Trees,21.0,20.0,20.83,21.71721333333346
+MBEYI lab (granite + Ugwuegu sandstone),4,Extra Trees,28.0,20.0,23.67,24.03610000000004
+MBEYI lab (granite + Ugwuegu sandstone),4,Gradient Boosting,7.0,20.0,13.83,17.27685071536146
+MBEYI lab (granite + Ugwuegu sandstone),4,Gradient Boosting,14.0,20.0,17.04,19.62682314082939
+MBEYI lab (granite + Ugwuegu sandstone),4,Gradient Boosting,21.0,20.0,20.83,21.079252763829487
+MBEYI lab (granite + Ugwuegu sandstone),4,Gradient Boosting,28.0,20.0,23.67,25.400392284339983
+MBEYI lab (granite + Ugwuegu sandstone),4,HistGradientBoosting,7.0,20.0,13.83,18.905191427046642
+MBEYI lab (granite + Ugwuegu sandstone),4,HistGradientBoosting,14.0,20.0,17.04,19.29213932425809
+MBEYI lab (granite + Ugwuegu sandstone),4,HistGradientBoosting,21.0,20.0,20.83,19.325121087329503
+MBEYI lab (granite + Ugwuegu sandstone),4,HistGradientBoosting,28.0,20.0,23.67,25.513087206262167
+MBEYI lab (granite + Ugwuegu sandstone),4,SVR,7.0,20.0,13.83,16.67799855196524
+MBEYI lab (granite + Ugwuegu sandstone),4,SVR,14.0,20.0,17.04,18.315617277543414
+MBEYI lab (granite + Ugwuegu sandstone),4,SVR,21.0,20.0,20.83,19.893470015374042
+MBEYI lab (granite + Ugwuegu sandstone),4,SVR,28.0,20.0,23.67,21.40325933903296
+MBEYI lab (granite + Ugwuegu sandstone),4,MLP Neural Network,7.0,20.0,13.83,13.030070796955332
+MBEYI lab (granite + Ugwuegu sandstone),4,MLP Neural Network,14.0,20.0,17.04,14.357084269320865
+MBEYI lab (granite + Ugwuegu sandstone),4,MLP Neural Network,21.0,20.0,20.83,16.728351294988784
+MBEYI lab (granite + Ugwuegu sandstone),4,MLP Neural Network,28.0,20.0,23.67,20.581571114451727
+MBEYI lab (granite + Ugwuegu sandstone),4,XGBoost,7.0,20.0,13.83,17.58209991455078
+MBEYI lab (granite + Ugwuegu sandstone),4,XGBoost,14.0,20.0,17.04,18.22866439819336
+MBEYI lab (granite + Ugwuegu sandstone),4,XGBoost,21.0,20.0,20.83,18.925077438354492
+MBEYI lab (granite + Ugwuegu sandstone),4,XGBoost,28.0,20.0,23.67,25.07943344116211
+MBEYI lab (granite + Ugwuegu sandstone),4,LightGBM,7.0,20.0,13.83,17.079122610973997
+MBEYI lab (granite + Ugwuegu sandstone),4,LightGBM,14.0,20.0,17.04,18.65145797107234
+MBEYI lab (granite + Ugwuegu sandstone),4,LightGBM,21.0,20.0,20.83,19.679257585156307
+MBEYI lab (granite + Ugwuegu sandstone),4,LightGBM,28.0,20.0,23.67,26.4076069474663
+MBEYI lab (granite + Ugwuegu sandstone),4,CatBoost,7.0,20.0,13.83,17.9637380178495
+MBEYI lab (granite + Ugwuegu sandstone),4,CatBoost,14.0,20.0,17.04,19.76207111674664
+MBEYI lab (granite + Ugwuegu sandstone),4,CatBoost,21.0,20.0,20.83,22.459389811634086
+MBEYI lab (granite + Ugwuegu sandstone),4,CatBoost,28.0,20.0,23.67,25.637133002775528
+Literature: 100% sandstone aggregate,1159,Extra Trees,7.0,100.0,7.92,19.976331904761842
+Literature: 100% sandstone aggregate,1159,Extra Trees,7.0,100.0,10.19,19.976331904761842
+Literature: 100% sandstone aggregate,1159,Extra Trees,7.0,100.0,10.47,19.976331904761842
+Literature: 100% sandstone aggregate,1159,Extra Trees,14.0,100.0,10.75,23.899199999999972
+Literature: 100% sandstone aggregate,1159,Extra Trees,14.0,100.0,10.19,23.899199999999972
+Literature: 100% sandstone aggregate,1159,Extra Trees,14.0,100.0,11.32,23.899199999999972
+Literature: 100% sandstone aggregate,1159,Extra Trees,28.0,100.0,10.75,29.263541352851885
+Literature: 100% sandstone aggregate,1159,Extra Trees,28.0,100.0,13.58,29.263541352851885
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,7.0,100.0,7.92,-58.83417980283974
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,7.0,100.0,10.19,-58.83417980283974
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,7.0,100.0,10.47,-58.83417980283974
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,14.0,100.0,10.75,-58.02779261830675
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,14.0,100.0,10.19,-58.02779261830675
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,14.0,100.0,11.32,-58.02779261830675
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,28.0,100.0,10.75,-56.415018249240774
+Literature: 100% sandstone aggregate,1159,Multiple Linear Regression,28.0,100.0,13.58,-56.415018249240774
+Literature: 100% sandstone aggregate,1159,Random Forest,7.0,100.0,7.92,19.77930663601446
+Literature: 100% sandstone aggregate,1159,Random Forest,7.0,100.0,10.19,19.77930663601446
+Literature: 100% sandstone aggregate,1159,Random Forest,7.0,100.0,10.47,19.77930663601446
+Literature: 100% sandstone aggregate,1159,Random Forest,14.0,100.0,10.75,22.907991168831163
+Literature: 100% sandstone aggregate,1159,Random Forest,14.0,100.0,10.19,22.907991168831163
+Literature: 100% sandstone aggregate,1159,Random Forest,14.0,100.0,11.32,22.907991168831163
+Literature: 100% sandstone aggregate,1159,Random Forest,28.0,100.0,10.75,30.368823030014525
+Literature: 100% sandstone aggregate,1159,Random Forest,28.0,100.0,13.58,30.368823030014525

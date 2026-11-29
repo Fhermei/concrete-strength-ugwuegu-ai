@@ -1,0 +1,13 @@
+feature,spearman_rho,spearman_p,pearson_r,pearson_p
+water_binder_ratio,-0.6933,0.0,-0.6802,0.0
+water_cement_ratio,-0.589,0.0,-0.4851,0.0
+cement,0.5345,0.0,0.5257,0.0
+age_days,0.3831,0.0,0.2251,0.0
+water,-0.3544,0.0,-0.3001,0.0
+fine_aggregate,-0.2649,0.0,-0.2411,0.0
+sandstone_pct,-0.1364,0.0,-0.1213,0.0
+sandstone,-0.1364,0.0,-0.1235,0.0
+coarse_aggregate,0.0523,0.0075,0.0678,0.0005
+superplasticizer,0.0432,0.0272,0.1123,0.0
+fly_ash,-0.0342,0.08,-0.0552,0.0048
+ggbs_slag,-0.0023,0.9057,-0.0115,0.5583

@@ -1,0 +1,15 @@
+study,model,n,R2,RMSE,MAE,MAPE,Within10pct
+Literature: 100% sandstone aggregate,Extra Trees,8,-83.8536,13.4132,13.123,124.3434,0.0
+Literature: 100% sandstone aggregate,Multiple Linear Regression,8,-2217.2951,68.5813,68.5732,655.5302,0.0
+Literature: 100% sandstone aggregate,Random Forest,8,-83.2975,13.3691,12.9537,122.3951,0.0
+MBEYI lab (granite + Ugwuegu sandstone),CatBoost,20,-5.515,11.1203,7.3196,33.0974,20.0
+MBEYI lab (granite + Ugwuegu sandstone),Decision Tree,20,-1.1443,6.3798,5.0675,26.0017,30.0
+MBEYI lab (granite + Ugwuegu sandstone),Extra Trees,20,0.6273,2.6599,1.5907,7.2129,80.0
+MBEYI lab (granite + Ugwuegu sandstone),Gradient Boosting,20,0.592,2.783,2.3992,12.0013,45.0
+MBEYI lab (granite + Ugwuegu sandstone),HistGradientBoosting,20,-1.0084,6.1743,4.7736,22.8859,40.0
+MBEYI lab (granite + Ugwuegu sandstone),LightGBM,20,-1.1163,6.3379,4.9645,22.7411,25.0
+MBEYI lab (granite + Ugwuegu sandstone),MLP Neural Network,20,0.7313,2.2585,1.7695,7.9809,60.0
+MBEYI lab (granite + Ugwuegu sandstone),Multiple Linear Regression,20,-1.7537,7.2297,6.2444,31.0207,15.0
+MBEYI lab (granite + Ugwuegu sandstone),Random Forest,20,0.6046,2.7396,2.1812,10.8522,50.0
+MBEYI lab (granite + Ugwuegu sandstone),SVR,20,0.7058,2.3633,1.7907,8.9475,80.0
+MBEYI lab (granite + Ugwuegu sandstone),XGBoost,20,-2.921,8.627,6.0007,27.7294,35.0
