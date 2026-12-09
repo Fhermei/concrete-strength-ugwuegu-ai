@@ -88,3 +88,16 @@ def add_derived(df):
     tot = df["coarse_aggregate"] + df["sandstone"]
     df["sandstone_pct"] = 100.0 * df["sandstone"] / tot.where(tot > 0, 1.0)
     return df
+
+
+# ---- Supervisor's corrections -------------------------------------------------------------
+# (1) Mix designs entered as nominal ratios by mass, cement : sand : coarse aggregate
+RATIO_PRESETS = {"1 : 2 : 4": (2.0, 4.0), "1 : 3 : 6": (3.0, 6.0),
+                 "1 : 4 : 8": (4.0, 8.0), "1 : 5 : 10": (5.0, 10.0)}
+CUSTOM_RATIO = "Custom ratio"
+# (2) Sandstone replacing granite is restricted to the researcher's laboratory levels
+SANDSTONE_LEVELS = [0, 5, 10, 15, 20]
+# Relative densities (t/m3) used to convert a ratio into kg per m3 of compacted concrete
+SG = {"cement": 3.15, "sand": 2.65, "granite": 2.65, "sandstone": 2.55,
+      "fly_ash": 2.30, "ggbs_slag": 2.90, "water": 1.00}
+ENTRAPPED_AIR = 0.01      # 1 % entrapped air by volume

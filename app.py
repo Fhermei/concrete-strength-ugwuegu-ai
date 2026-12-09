@@ -465,16 +465,21 @@ elif page == "Predict & Recommend":
     page_head("Predict & Recommend",
               "Enter a concrete mix to obtain its predicted compressive strength, a 90 % prediction interval "
               "and an engineering recommendation against your design target.")
+    MODE_RATIO = "Mix ratio  (cement : sand : coarse)"
+    MODE_DIRECT = "Direct quantities  (kg/m³)"
+    LAB = dict(mode=MODE_RATIO, ratio="1 : 2 : 4", auto=False, cement=300, wc=0.50, age=28)
     PRESETS = {
         "Custom mix": None,
-        "Lab Mix 1 - control (0 % sandstone)": dict(cement=300, fine=600, coarse=1200, pct=0, wc=0.50, age=28),
-        "Lab Mix 2 - 5 % sandstone": dict(cement=300, fine=600, coarse=1200, pct=5, wc=0.50, age=28),
-        "Lab Mix 3 - 10 % sandstone": dict(cement=300, fine=600, coarse=1200, pct=10, wc=0.50, age=28),
-        "Lab Mix 4 - 15 % sandstone": dict(cement=300, fine=600, coarse=1200, pct=15, wc=0.50, age=28),
-        "Lab Mix 5 - 20 % sandstone": dict(cement=300, fine=600, coarse=1200, pct=20, wc=0.50, age=28),
-        "Structural mix (C30 attempt, 10 % sandstone)": dict(cement=380, fine=700, coarse=1100, pct=10, wc=0.45, age=28),
+        "Lab Mix 1 - control (0 % sandstone)": dict(LAB, pct=0),
+        "Lab Mix 2 - 5 % sandstone": dict(LAB, pct=5),
+        "Lab Mix 3 - 10 % sandstone": dict(LAB, pct=10),
+        "Lab Mix 4 - 15 % sandstone": dict(LAB, pct=15),
+        "Lab Mix 5 - 20 % sandstone": dict(LAB, pct=20),
+        "Nominal 1 : 3 : 6 (10 % sandstone)": dict(mode=MODE_RATIO, ratio="1 : 3 : 6", auto=True, wc=0.55, pct=10, age=28),
+        "Structural mix (C30 attempt, 10 % sandstone)": dict(mode=MODE_DIRECT, cement=380, fine=700, coarse=1100, pct=10, wc=0.45, age=28),
     }
-    defaults = dict(cement=300, fine=600, coarse=1200, pct=10, wc=0.50, age=28, fly=0, ggbs=0, sp=0, fck=25, sd=5.0)
+    defaults = dict(mode=MODE_RATIO, ratio="1 : 2 : 4", rs=2.0, rg=4.0, auto=True, cement=300, fine=600, coarse=1200,
+                    pct=10, wc=0.50, age=28, fly=0, ggbs=0, sp=0, fck=25, sd=5.0)
     for k, v in defaults.items():
         st.session_state.setdefault("in_" + k, v)
 
@@ -487,22 +492,47 @@ elif page == "Predict & Recommend":
     st.selectbox("Mix preset (optional)", list(PRESETS.keys()), key="preset", on_change=apply_preset)
     left, right = st.columns([1, 1.25], gap="large")
     with left:
+        # choices that change which fields appear sit OUTSIDE the form so they react immediately
+        panel_head("Mix design", "choose how the mix is entered")
+        mode = st.radio("Input method", [MODE_RATIO, MODE_DIRECT], key="in_mode", horizontal=True,
+                        label_visibility="collapsed")
+        ratio_mode = mode == MODE_RATIO
+        if ratio_mode:
+            r1, r2 = st.columns(2)
+            ratio_name = r1.selectbox("Nominal mix ratio  1 : sand : coarse", list(RATIO_PRESETS) + [CUSTOM_RATIO], key="in_ratio")
+            if ratio_name == CUSTOM_RATIO:
+                rs = r2.number_input("Sand parts", 0.5, 10.0, step=0.5, key="in_rs")
+                rg = r2.number_input("Coarse parts", 1.0, 20.0, step=0.5, key="in_rg")
+            else:
+                rs, rg = RATIO_PRESETS[ratio_name]
+                r2.markdown(f'<div style="padding-top:1.9rem;color:#52525B">cement 1 : sand <b>{rs:g}</b> : coarse <b>{rg:g}</b></div>',
+                            unsafe_allow_html=True)
+            auto = st.checkbox("Work out cement content from the ratio and w/c (absolute-volume method)", key="in_auto")
         with st.form("mixform"):
-            panel_head("Mix proportions", "per m³ of concrete")
             c1, c2 = st.columns(2)
-            cement = c1.number_input("Cement (kg/m³)", 50, 700, step=5, key="in_cement")
-            fine = c2.number_input("Fine aggregate / sand (kg/m³)", 300, 1300, step=10, key="in_fine")
-            coarse = c1.number_input("Total coarse aggregate (kg/m³)", 300, 1600, step=10, key="in_coarse")
-            pct = c2.slider("Ugwuegu sandstone replacing granite (%)", 0, 100, key="in_pct")
+            if ratio_mode:
+                cement = None if auto else c1.number_input("Cement (kg/m³)", 50, 700, step=5, key="in_cement")
+                fine = coarse = None
+            else:
+                cement = c1.number_input("Cement (kg/m³)", 50, 700, step=5, key="in_cement")
+                fine = c2.number_input("Fine aggregate / sand (kg/m³)", 300, 1300, step=10, key="in_fine")
+                coarse = c1.number_input("Total coarse aggregate (kg/m³)", 300, 1600, step=10, key="in_coarse")
+            pct = c2.select_slider("Ugwuegu sandstone replacing granite (%)", options=SANDSTONE_LEVELS, key="in_pct")
             wc = c1.number_input("Water-cement ratio", 0.20, 1.00, step=0.01, format="%.2f", key="in_wc")
             age = c2.number_input("Curing age (days)", 1, 365, step=1, key="in_age")
-            st.caption(f"Water content will be computed as w/c × cement = **{wc * cement:.1f} kg/m³**; "
-                       f"granite = **{coarse * (1 - pct / 100):.0f}**, sandstone = **{coarse * pct / 100:.0f} kg/m³**.")
             with st.expander("Optional supplementary materials and admixture"):
                 d1, d2, d3 = st.columns(3)
                 fly = d1.number_input("Fly ash (kg/m³)", 0, 400, step=5, key="in_fly")
                 ggbs = d2.number_input("GGBS (kg/m³)", 0, 400, step=5, key="in_ggbs")
                 sp = d3.number_input("Superplasticizer (kg/m³)", 0.0, 35.0, step=0.5, key="in_sp")
+            if ratio_mode:
+                q = inf.ratio_to_mix(rs, rg, wc, pct, cement, fly, ggbs)
+            else:
+                q = dict(cement=cement, fine=fine, coarse=coarse, granite=coarse * (1 - pct / 100),
+                         sandstone=coarse * pct / 100, water=wc * cement)
+            st.caption(f"Resulting batch per m³ - cement **{q['cement']:.0f}**, sand **{q['fine']:.0f}**, granite **{q['granite']:.0f}**, "
+                       f"sandstone **{q['sandstone']:.0f}**, water **{q['water']:.0f}** kg "
+                       f"(ratio 1 : {q['fine'] / q['cement']:.2f} : {q['coarse'] / q['cement']:.2f}).")
             st.markdown("")
             panel_head("Design target")
             e1, e2 = st.columns(2)
@@ -513,14 +543,14 @@ elif page == "Predict & Recommend":
     with right:
         out = st.empty()
         if not go and "result" not in st.session_state:
-            out.markdown(wave_html("Enter a mix and select <b>Predict Strength</b>"), unsafe_allow_html=True)
+            out.markdown(wave_html("Choose a mix ratio (or quantities) and select <b>Predict Strength</b>"), unsafe_allow_html=True)
 
         if go:
-            water = wc * cement
-            granite = coarse * (1 - pct / 100)
-            sand = coarse * pct / 100
+            cement, fine = q["cement"], q["fine"]
+            water, granite, sand = q["water"], q["granite"], q["sandstone"]
             mix = dict(cement=cement, fine=fine, granite=granite, sandstone=sand, water=water, wc=wc, age=age,
-                       fly=fly, ggbs=ggbs, sp=sp)
+                       fly=fly, ggbs=ggbs, sp=sp,
+                       ratio=f"1 : {fine / cement:.2f} : {q['coarse'] / cement:.2f}")
             trace = []
             def show_steps(msg):
                 out.markdown(wave_html(msg) + "".join(f'<div class="step">{t}</div>' for t in trace), unsafe_allow_html=True)
@@ -613,9 +643,9 @@ elif page == "Predict & Recommend":
             fig = chart_committee(res, meta["best_model"])
             st.pyplot(fig); plt.close(fig)
 
-        rep = pd.DataFrame({"Item": ["Cement", "Sand", "Granite", "Sandstone", "Water", "W/C", "Age (d)", "Fly ash", "GGBS", "SP",
+        rep = pd.DataFrame({"Item": ["Mix ratio (c:s:coarse)", "Sandstone % of coarse", "Cement", "Sand", "Granite", "Sandstone", "Water", "W/C", "Age (d)", "Fly ash", "GGBS", "SP",
                                      "Predicted (MPa)", "Lower 90%", "Upper 90%", "28-day pred", "Status"],
-                            "Value": [mix["cement"], mix["fine"], mix["granite"], mix["sandstone"], mix["water"], mix["wc"], mix["age"],
+                            "Value": [mix["ratio"], round(100 * mix["sandstone"] / max(mix["granite"] + mix["sandstone"], 1e-9)), mix["cement"], mix["fine"], mix["granite"], mix["sandstone"], mix["water"], mix["wc"], mix["age"],
                                       mix["fly"], mix["ggbs"], mix["sp"], round(res["prediction"], 2), round(res["lower"], 2),
                                       round(res["upper"], 2), round(R["pred28"], 2), R["status"]]})
         st.markdown("")

@@ -29,6 +29,25 @@ def mix_to_frame(cement, fine, granite, sandstone, water, age, fly=0.0, ggbs=0.0
     return pd.DataFrame([row])[FEATURES]
 
 
+def ratio_to_mix(rs, rg, wc, pct, cement=None, fly=0.0, ggbs=0.0, air=ENTRAPPED_AIR):
+    """Convert a nominal mix ratio 1 : rs : rg (cement : sand : coarse, by mass) into kg/m3.
+
+    cement=None  -> cement content found from the absolute-volume (yield) equation so the batch makes 1 m3:
+        1 = c/SGc + rs*c/SGs + rg*c*[(1-p)/SGg + p/SGss] + wc*c/SGw + fly/SGf + ggbs/SGb + air
+    cement=value -> the user's own cement content is used (ratio and w/c still fix the rest).
+    pct          -> % of the coarse aggregate that is Ugwuegu sandstone (rest is granite).
+    """
+    p = pct / 100.0
+    if cement is None:
+        per_kg = (1 / SG["cement"] + rs / SG["sand"] + rg * ((1 - p) / SG["granite"] + p / SG["sandstone"])
+                  + wc / SG["water"]) / 1000.0
+        rest = 1.0 - air - (fly / SG["fly_ash"] + ggbs / SG["ggbs_slag"]) / 1000.0
+        cement = max(rest, 0.05) / per_kg
+    coarse = rg * cement
+    return dict(cement=cement, fine=rs * cement, coarse=coarse, granite=coarse * (1 - p), sandstone=coarse * p,
+                water=wc * cement)
+
+
 def predict(meta, best, committee, X):
     """Returns dict with best-model value, 90% interval, committee spread."""
     p = float(best.predict(X)[0])
@@ -73,8 +92,9 @@ def _sweep(meta, best, base, key_fn, values):
     return best.predict(X)
 
 
-def sandstone_sweep(best, mix, steps=np.arange(0, 101, 5)):
-    """Vary % sandstone replacement of total coarse aggregate; keep everything else fixed."""
+def sandstone_sweep(best, mix, steps=SANDSTONE_LEVELS):
+    """Vary % sandstone replacement (0, 5, 10, 15, 20 % - the laboratory levels); keep everything else fixed."""
+    steps = np.array(steps)
     tot = mix["granite"] + mix["sandstone"]
     out = []
     for pct in steps:
@@ -127,11 +147,11 @@ def recommendations(meta, best, mix, pred28, fck, sd=STD_DEV_MPA):
                 run.append(p)
             else:
                 break
-        cap = " Only 0-20 % is backed by the laboratory series - confirm anything above 20 % with trial cubes; the practical recommendation is capped at 20 %." if max(run) > 20 else ""
+        cap = " Levels tested: 0, 5, 10, 15 and 20 % (the laboratory series)."
         recs.append(("info", f"Model sweep: with this cement/water/aggregate system the highest sandstone replacement that still "
                              f"meets {tgt:.1f} MPa is about {max(run):.0f} % of the coarse aggregate (you entered {cur_pct:.0f} %)." + cap))
     else:
-        recs.append(("warn", "Model sweep: no sandstone replacement level (0-100 %) meets the target with this cement/water system - "
+        recs.append(("warn", "Model sweep: no sandstone replacement level (0, 5, 10, 15 or 20 %) meets the target with this cement/water system - "
                              "improve the paste first (lower w/c or higher cement)."))
     # fix suggestions if not passing
     if margin < 0:
